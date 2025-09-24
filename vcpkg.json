@@ -1,0 +1,22 @@
+{
+    "name": "allcpp-agent",
+    "version-string": "0.0.1",
+    "maintainers": [
+        "Particle_G <particle_g@outlook.com>"
+    ],
+    "description": "Network agent for allcpp-evolved",
+    "homepage": "https://github.com/STEA-TEAM/allcpp-agent",
+    "documentation": "https://github.com/STEA-TEAM/allcpp-agent/blob/main/README.md",
+    "license": "MIT",
+    "dependencies": [
+        {
+            "name": "cpp-httplib",
+            "default-features": false,
+            "features": [
+                "openssl"
+            ]
+        },
+        "magic-enum",
+        "nlohmann-json"
+    ]
+}

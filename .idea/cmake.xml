@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="CMakeSharedSettings">
+    <configurations>
+      <configuration PROFILE_NAME="Debug-VS_x64" ENABLED="true" CONFIG_NAME="Debug" TOOLCHAIN_NAME="VS_x64" GENERATION_OPTIONS="-DVCPKG_TARGET_TRIPLET=x64-windows-static" />
+    </configurations>
+  </component>
+</project>
